@@ -1,0 +1,11 @@
+# Core — required for Google and Sphinx engines
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.13           # microphone support
+
+# Offline engine (optional)
+pocketsphinx>=5.0.0       # CMU Sphinx offline recognition
+
+# High-accuracy offline engine (optional)
+transformers>=4.30.0      # Wav2Vec2 model
+torch>=2.0.0
+torchaudio>=2.0.0
